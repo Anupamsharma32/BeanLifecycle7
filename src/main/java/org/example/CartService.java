@@ -8,20 +8,17 @@ import java.util.HashMap;
 import java.util.Map;
 
 @Component
-public class CartService implements InitializingBean {
+public class CartService   {
     Map<Integer,String> mp;
     public CartService(){
         mp=new HashMap<>();
         System.out.println("Cart Service Called");
     }
+  public void start(){
+      System.out.println("start method");
+  }
 
 
-    @Override
-    public void afterPropertiesSet() throws Exception {
-        System.out.println("Initialization callback");
-    mp.put(2,"Anupam");
-    mp.put(1,"Rohit");
-    }
     public void addToCart(){
         System.out.println("Added to Cart");
     }

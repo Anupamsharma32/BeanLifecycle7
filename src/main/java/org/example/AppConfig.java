@@ -8,7 +8,8 @@ import org.springframework.context.annotation.Configuration;
 @Configuration
 @ComponentScan
 public class AppConfig {
-   public void demo(){
-       System.out.println("Called!!!");
+   @Bean(initMethod = "start")
+    public CartService getCartBean(){
+       return new CartService();
    }
 }
