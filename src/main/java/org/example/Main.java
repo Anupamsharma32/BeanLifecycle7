@@ -12,5 +12,7 @@ public class Main {
 //
 //        AppConfig appConfig=context.getBean(AppConfig.class);
 //        appConfig.demo();
+        UserService userService=context.getBean(UserService.class);
+        userService.setBeanName("Anupam");
     }
 }
