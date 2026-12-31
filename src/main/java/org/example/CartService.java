@@ -1,6 +1,7 @@
 package org.example;
 
 
+import jakarta.annotation.PostConstruct;
 import org.springframework.beans.factory.InitializingBean;
 import org.springframework.stereotype.Component;
 
@@ -13,15 +14,17 @@ public class CartService   {
     public CartService(){
         mp=new HashMap<>();
         System.out.println("Cart Service Called");
+        mp.put(2,"Anupam");
     }
+  @PostConstruct
   public void start(){
       System.out.println("start method");
   }
 
 
-    public void addToCart(){
-        System.out.println("Added to Cart");
-    }
+//    public void addToCart(){
+//        System.out.println("Added to Cart");
+//    }
     public String getValue(int key){
         return mp.get(key);
     }

@@ -15,6 +15,6 @@ public class Main {
 //        UserService userService=context.getBean(UserService.class);
 //        userService.setBeanName("Anupam");
         CartService cartService=context.getBean(CartService.class);
-        System.out.println( cartService.getValue(2));
+        System.out.println(cartService.getValue(2));
     }
 }
