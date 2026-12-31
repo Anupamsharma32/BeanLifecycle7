@@ -12,7 +12,9 @@ public class Main {
 //
 //        AppConfig appConfig=context.getBean(AppConfig.class);
 //        appConfig.demo();
-        UserService userService=context.getBean(UserService.class);
-        userService.setBeanName("Anupam");
+//        UserService userService=context.getBean(UserService.class);
+//        userService.setBeanName("Anupam");
+        CartService cartService=context.getBean(CartService.class);
+        System.out.println( cartService.getValue(2));
     }
 }
