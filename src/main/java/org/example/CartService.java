@@ -9,8 +9,8 @@ import org.springframework.stereotype.Component;
 import java.util.HashMap;
 import java.util.Map;
 
-@Component
-public class CartService  implements DisposableBean {
+
+public class CartService  {
     Map<Integer,String> mp;
     public CartService(){
         mp=new HashMap<>();
@@ -30,10 +30,12 @@ public class CartService  implements DisposableBean {
         return mp.get(key);
     }
 
-    @Override
-    public void destroy() throws Exception {
+
+
+    public void stop() throws Exception {
         mp.clear();
         System.out.println("Bean is getting destroyed");
 
     }
+
 }
